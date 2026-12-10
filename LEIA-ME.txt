@@ -1,0 +1,57 @@
+PORTA DE ENTRADA DA CULTURA · PROTÓTIPO V9
+==========================================
+
+Protótipo navegável do redesenho na versão V9, com três páginas:
+
+  index.html      Página inicial
+  promac.html     PROMAC
+  formacao.html   Programas de Formação
+
+
+COMO ABRIR
+----------
+- No computador: abra index.html no navegador (Chrome, Edge, Safari ou Firefox).
+- Para mandar um link: publique a pasta inteira em qualquer hospedagem de site estático
+  (Netlify, Vercel, GitHub Pages ou o servidor da Prefeitura). Não precisa de banco de dados
+  nem de programação no servidor.
+- As fontes vêm do Google Fonts: sem internet, o texto aparece numa fonte parecida.
+
+
+O QUE FUNCIONA
+--------------
+- Navegação entre as três páginas (links de redirecionamento):
+    Início → PROMAC e Formação: menu do cabeçalho (computador) e cartões de "Entre por aqui"
+    PROMAC → Início: logo e "Início" no caminho da página
+    PROMAC → Formação: menu do cabeçalho (computador) e bloco "Outras áreas de inscrição" no fim da página
+    Formação → Início: logo e "Início" no caminho da página
+    Formação → PROMAC: menu do cabeçalho (computador) e bloco "Outras áreas de inscrição"
+  Os outros links (Fomento, Programação Cultural, Oficinas, campanhas, tutoriais) abrem o site atual
+  em outra aba; Login, Entrar e Criar cadastro levam ao sistema atual (app.portadeentrada...).
+- Tema claro e escuro: botão da lua/sol no cabeçalho. A escolha fica salva no navegador.
+- Palco da página inicial: 4 campanhas com foto em destaque. Miniaturas com barra de progresso,
+  pausar e troca automática quando a barra enche (7 segundos). No celular e no tablet, anterior,
+  próxima e pausar ficam sobre a foto. Se o sistema pedir menos movimento, começa pausado.
+- Página do PROMAC: "Nesta página" leva a cada seção; no celular, os documentos abrem e fecham.
+- Tamanhos de tela: celular, tablet, computador e telas muito largas. Abaixo da largura para
+  a qual cada layout foi desenhado, a página é reduzida proporcionalmente.
+
+
+O QUE NÃO FAZ PARTE DO PROTÓTIPO
+--------------------------------
+- Páginas que não são estas três abrem o site atual em outra aba.
+- Links ainda sem endereço (Site do PROMAC, alguns documentos) mostram um aviso.
+- Botões de acessibilidade (Libras, leitura em voz) mostram um aviso: são recursos da Prefeitura.
+- O botão de menu no celular e no tablet mostra um aviso: o menu completo ainda não foi desenhado.
+- "Prazo: [DD/MM/AAAA]" e "até [DD/MM/AAAA]" são campos a preencher com as datas reais.
+- Fotos da página inicial são imagens de banco (Unsplash) no lugar das fotos das campanhas.
+  As fotos e ilustrações do PROMAC e da Formação vêm da página atual.
+- A página tem "noindex": buscadores não a indexam.
+- A faixa "Protótipo V9 · não é o site oficial" no fim de cada página fica em assets/site.css
+  (.proto-tag) e no fim de cada .html.
+
+
+ARQUIVOS
+--------
+  assets/site.css   cores dos temas, tamanhos de tela, estados de botão
+  assets/site.js    tema, carrossel, ajuste à largura da janela, avisos
+  assets/img/       fotos (até 1920 px de largura)

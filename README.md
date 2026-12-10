@@ -1,7 +1,7 @@
 # Porta de Entrada da Cultura · Protótipo V9
 
-Protótipo navegável (site estático) do redesenho do Porta de Entrada da Cultura, versão V9.
-Palco de fundo fixo com a foto da campanha em destaque, miniaturas com progresso e troca de tema claro/escuro.
+Protótipo navegável (site estático) do redesenho do Porta de Entrada da Cultura, versão V9, com as alterações do time de UX.
+Layout único e responsivo, palco com a foto da campanha em destaque e miniaturas com progresso, cabeçalho flutuante, menu no celular e troca de tema claro/escuro.
 
 > Protótipo de design. **Não é o site oficial** da Prefeitura de São Paulo.
 
